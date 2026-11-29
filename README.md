@@ -279,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0002-add-two-numbers) |
 | [0043-multiply-strings](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0050-powx-n) |
 | [0412-fizz-buzz](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0412-fizz-buzz) |
@@ -623,11 +624,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0050-powx-n) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/3483-unique-3-digit-even-numbers) |
 ## Combinatorics
