@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
+| [0046-permutations](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0120-triangle](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0120-triangle) |
@@ -642,6 +643,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0046-permutations) |
 | [0301-remove-invalid-parentheses](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/1096-brace-expansion-ii) |
 ## Bracket Sequences
