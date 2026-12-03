@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
 | [0046-permutations](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0053-maximum-subarray) |
+| [0079-word-search](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0079-word-search) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0120-triangle](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0043-multiply-strings) |
+| [0079-word-search](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0115-distinct-subsequences) |
 | [0301-remove-invalid-parentheses](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0301-remove-invalid-parentheses) |
 | [0412-fizz-buzz](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0412-fizz-buzz) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0079-word-search) |
 | [0832-flipping-an-image](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/1254-number-of-closed-islands) |
@@ -494,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0101-symmetric-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0111-minimum-depth-of-binary-tree) |
@@ -649,6 +653,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0046-permutations) |
+| [0079-word-search](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/1096-brace-expansion-ii) |
 ## Bracket Sequences
