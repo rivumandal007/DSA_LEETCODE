@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0007-reverse-integer) |
 | [0043-multiply-strings](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0050-powx-n) |
 | [0412-fizz-buzz](https://github.com/rivumandal007/DSA_LEETCODE/tree/master/0412-fizz-buzz) |
